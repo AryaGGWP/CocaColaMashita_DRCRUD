@@ -162,7 +162,22 @@ namespace Praktikum6
 
                 int result = cmd.ExecuteNonQuery();
 
-                
+                if (result > 0)
+                {
+                    MessageBox.Show("Data berhasil diupdate");
+                    ClearForm();
+                    btnLoad.PerformClick();
+                }
+                else
+                {
+                    MessageBox.Show("Data tidak ditemukan");
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Terjadi kesalahan: " + ex.Message);
+            }
+        }
 
 
         private void textBox1_TextChanged(object sender, EventArgs e)
