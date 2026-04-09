@@ -1,0 +1,10 @@
+C:\Kuliah\PABD\Praktikum6\Praktikum6\obj\Debug\Praktikum6.csproj.AssemblyReference.cache
+C:\Kuliah\PABD\Praktikum6\Praktikum6\obj\Debug\Praktikum6.FormMahasiswa.resources
+C:\Kuliah\PABD\Praktikum6\Praktikum6\obj\Debug\Praktikum6.Properties.Resources.resources
+C:\Kuliah\PABD\Praktikum6\Praktikum6\obj\Debug\Praktikum6.csproj.GenerateResource.cache
+C:\Kuliah\PABD\Praktikum6\Praktikum6\obj\Debug\Praktikum6.csproj.CoreCompileInputs.cache
+C:\Kuliah\PABD\Praktikum6\Praktikum6\bin\Debug\Praktikum6.exe.config
+C:\Kuliah\PABD\Praktikum6\Praktikum6\bin\Debug\Praktikum6.exe
+C:\Kuliah\PABD\Praktikum6\Praktikum6\bin\Debug\Praktikum6.pdb
+C:\Kuliah\PABD\Praktikum6\Praktikum6\obj\Debug\Praktikum6.exe
+C:\Kuliah\PABD\Praktikum6\Praktikum6\obj\Debug\Praktikum6.pdb
